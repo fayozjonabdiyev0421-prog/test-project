@@ -1,1 +1,1 @@
-# test-project
+Bu mening birinchi GitHub loyiham.
